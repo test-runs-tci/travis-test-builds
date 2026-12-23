@@ -2,7 +2,7 @@ language: shell
 os: linux
 install: skip
 script:
-  - sleep 20
+  - sleep 10
 jobs:
   include:
     - dist: bionic
